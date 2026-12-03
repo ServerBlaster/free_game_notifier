@@ -1,17 +1,31 @@
 [
   {
     "platform": "Epic Games Store",
-    "title": "Firestone – Idle Clicker Online RPG",
+    "title": "Strange Antiquities",
     "status": "Fresh Drop",
-    "banner": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
-    "link": "https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b"
+    "banner": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+    "link": "https://store.epicgames.com/p/strange-antiquities-e37660"
   },
   {
     "platform": "Epic Games Store",
-    "title": "Bread and Fred",
+    "title": "Mystery Game 1 - Holiday Sale 2026",
     "status": "Fresh Drop",
-    "banner": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-    "link": "https://store.epicgames.com/p/bread-and-fred-1db362"
+    "banner": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+    "link": "https://store.epicgames.com/p/[]"
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "Werewolf: The Apocalypse - Earthblood",
+    "link": "https://gaming.amazon.com/claims/werewolf-the-apocalypse-earthblood-epic/dp/amzn1.pg.item.51cac85b-21fe-4e69-b048-3c70dfaf50d3?g=s&ingress=amzn&ref_=SM_WerewolfTheApocalypseEarthblood_S01_FGWP_CRWN",
+    "status": "Fresh Drop",
+    "banner": ""
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "CLeM",
+    "link": "https://gaming.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163?g=s&ingress=amzn&ref_=SM_CLeM_S01_FGWP_CRWN",
+    "status": "Fresh Drop",
+    "banner": ""
   },
   {
     "platform": "Prime Gaming",
@@ -43,15 +57,15 @@
   },
   {
     "platform": "Prime Gaming",
-    "title": "Werewolf: The Apocalypse - Earthblood",
-    "link": "https://gaming.amazon.com/claims/werewolf-the-apocalypse-earthblood-epic/dp/amzn1.pg.item.51cac85b-21fe-4e69-b048-3c70dfaf50d3?g=s&ingress=amzn&ref_=SM_WerewolfTheApocalypseEarthblood_S01_FGWP_CRWN",
+    "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+    "link": "https://gaming.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN",
     "status": "Fresh Drop",
     "banner": ""
   },
   {
     "platform": "Prime Gaming",
-    "title": "CLeM",
-    "link": "https://gaming.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163?g=s&ingress=amzn&ref_=SM_CLeM_S01_FGWP_CRWN",
+    "title": "Bloodshed",
+    "link": "https://gaming.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
     "status": "Fresh Drop",
     "banner": ""
   },
@@ -81,7 +95,31 @@
   },
   {
     "platform": "Prime Gaming",
+    "title": "MOUSE: P.I. For Hire",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "Adventure Time: Pirates of the Enchiridion",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
     "title": "NBA THE RUN",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "Warhammer 40,000: Space Marine 2",
     "link": "",
     "status": "Fresh Drop",
     "banner": "",
@@ -105,6 +143,22 @@
   },
   {
     "platform": "Prime Gaming",
+    "title": "CATAN",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "Azul",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
     "title": "Disney Epic Mickey: Rebrushed",
     "link": "",
     "status": "Fresh Drop",
@@ -121,6 +175,14 @@
   },
   {
     "platform": "Prime Gaming",
+    "title": "Dog Man: Bark in Action",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
     "title": "The Man with the Bag - Naughty or Nice",
     "link": "",
     "status": "Fresh Drop",
@@ -129,63 +191,15 @@
   },
   {
     "platform": "Prime Gaming",
+    "title": "LEGO® Star Wars™: The Skywalker Saga",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
     "title": "Assassin’s Creed® Mirage",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "Star Wars Outlaws",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "Assassin's Creed Valhalla",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "Avatar: Frontiers of Pandora",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "SONIC X SHADOW GENERATIONS",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "STAR WARS: Galactic Racer™",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "Marbles On Stream",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "Police Simulator: Patrol Officers",
     "link": "",
     "status": "Fresh Drop",
     "banner": "",
