@@ -18,6 +18,13 @@
   "Prime Gaming": [
     {
       "platform": "Prime Gaming",
+      "title": "CLeM",
+      "link": "https://gaming.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163?g=s&ingress=amzn&ref_=SM_CLeM_S01_FGWP_CRWN",
+      "status": "Fresh Drop",
+      "banner": ""
+    },
+    {
+      "platform": "Prime Gaming",
       "title": "Jurassic World Evolution 2",
       "link": "https://gaming.amazon.com/claims/jurassic-world-evolution-2-epic/dp/amzn1.pg.item.208bb96b-9ae6-4538-a1ff-c1831794f1b5?g=s&ingress=amzn&ref_=SM_JurassicWorldEvolution2_S01_FGWP_CRWN",
       "status": "Fresh Drop",
@@ -67,13 +74,6 @@
     },
     {
       "platform": "Prime Gaming",
-      "title": "CLeM",
-      "link": "https://gaming.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163?g=s&ingress=amzn&ref_=SM_CLeM_S01_FGWP_CRWN",
-      "status": "Fresh Drop",
-      "banner": ""
-    },
-    {
-      "platform": "Prime Gaming",
       "title": "Squirrel with a Gun",
       "link": "",
       "status": "Fresh Drop",
@@ -98,7 +98,7 @@
     },
     {
       "platform": "Prime Gaming",
-      "title": "MOUSE: P.I. For Hire",
+      "title": "Warhammer 40,000: Space Marine 2",
       "link": "",
       "status": "Fresh Drop",
       "banner": "",
@@ -106,7 +106,7 @@
     },
     {
       "platform": "Prime Gaming",
-      "title": "Adventure Time: Pirates of the Enchiridion",
+      "title": "CATAN",
       "link": "",
       "status": "Fresh Drop",
       "banner": "",
@@ -122,7 +122,7 @@
     },
     {
       "platform": "Prime Gaming",
-      "title": "Warhammer 40,000: Space Marine 2",
+      "title": "LEGO® Star Wars™: The Skywalker Saga",
       "link": "",
       "status": "Fresh Drop",
       "banner": "",
@@ -146,31 +146,7 @@
     },
     {
       "platform": "Prime Gaming",
-      "title": "CATAN",
-      "link": "",
-      "status": "Fresh Drop",
-      "banner": "",
-      "cta": "Claim on Prime Gaming"
-    },
-    {
-      "platform": "Prime Gaming",
-      "title": "Azul",
-      "link": "",
-      "status": "Fresh Drop",
-      "banner": "",
-      "cta": "Claim on Prime Gaming"
-    },
-    {
-      "platform": "Prime Gaming",
-      "title": "Disney Epic Mickey: Rebrushed",
-      "link": "",
-      "status": "Fresh Drop",
-      "banner": "",
-      "cta": "Claim on Prime Gaming"
-    },
-    {
-      "platform": "Prime Gaming",
-      "title": "Sushi Go Party!",
+      "title": "MOUSE: P.I. For Hire",
       "link": "",
       "status": "Fresh Drop",
       "banner": "",
@@ -186,7 +162,7 @@
     },
     {
       "platform": "Prime Gaming",
-      "title": "The Man with the Bag - Naughty or Nice",
+      "title": "Disney Epic Mickey: Rebrushed",
       "link": "",
       "status": "Fresh Drop",
       "banner": "",
@@ -194,7 +170,31 @@
     },
     {
       "platform": "Prime Gaming",
-      "title": "LEGO® Star Wars™: The Skywalker Saga",
+      "title": "Azul",
+      "link": "",
+      "status": "Fresh Drop",
+      "banner": "",
+      "cta": "Claim on Prime Gaming"
+    },
+    {
+      "platform": "Prime Gaming",
+      "title": "Sushi Go Party!",
+      "link": "",
+      "status": "Fresh Drop",
+      "banner": "",
+      "cta": "Claim on Prime Gaming"
+    },
+    {
+      "platform": "Prime Gaming",
+      "title": "Adventure Time: Pirates of the Enchiridion",
+      "link": "",
+      "status": "Fresh Drop",
+      "banner": "",
+      "cta": "Claim on Prime Gaming"
+    },
+    {
+      "platform": "Prime Gaming",
+      "title": "The Man with the Bag - Naughty or Nice",
       "link": "",
       "status": "Fresh Drop",
       "banner": "",
