@@ -87,22 +87,6 @@
   },
   {
     "platform": "Prime Gaming",
-    "title": "Pink Panther: Diamond Heist",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "Crisis Line: London",
-    "link": "",
-    "status": "Fresh Drop",
-    "banner": "",
-    "cta": "Claim on Prime Gaming"
-  },
-  {
-    "platform": "Prime Gaming",
     "title": "Warhammer 40,000: Space Marine 2",
     "link": "",
     "status": "Fresh Drop",
@@ -159,7 +143,7 @@
   },
   {
     "platform": "Prime Gaming",
-    "title": "Dog Man: Bark in Action",
+    "title": "Pink Panther: Diamond Heist",
     "link": "",
     "status": "Fresh Drop",
     "banner": "",
@@ -167,7 +151,7 @@
   },
   {
     "platform": "Prime Gaming",
-    "title": "Disney Epic Mickey: Rebrushed",
+    "title": "Crisis Line: London",
     "link": "",
     "status": "Fresh Drop",
     "banner": "",
@@ -184,6 +168,22 @@
   {
     "platform": "Prime Gaming",
     "title": "Sushi Go Party!",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "Dog Man: Bark in Action",
+    "link": "",
+    "status": "Fresh Drop",
+    "banner": "",
+    "cta": "Claim on Prime Gaming"
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "Disney Epic Mickey: Rebrushed",
     "link": "",
     "status": "Fresh Drop",
     "banner": "",
