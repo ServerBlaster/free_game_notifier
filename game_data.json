@@ -2,17 +2,17 @@
   "Epic Games Store": [
     {
       "platform": "Epic Games Store",
-      "title": "DEATHLOOP",
-      "status": "Fresh Drop",
-      "banner": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-      "link": "https://store.epicgames.com/p/deathloop"
-    },
-    {
-      "platform": "Epic Games Store",
-      "title": "Mystery Game 11 - Holiday Sale 2026",
+      "title": "Mystery Game 12 - Holiday Sale 2026",
       "status": "Fresh Drop",
       "banner": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/p/[]"
+    },
+    {
+      "platform": "Epic Games Store",
+      "title": "UNBEATABLE",
+      "status": "Fresh Drop",
+      "banner": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+      "link": "https://store.epicgames.com/p/unbeatable-e0ea49"
     }
   ],
   "Prime Gaming": [
