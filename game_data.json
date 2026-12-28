@@ -2,41 +2,20 @@
   "Epic Games Store": [
     {
       "platform": "Epic Games Store",
-      "title": "Monument Valley 3",
+      "title": "Alien: Isolation",
       "status": "Fresh Drop",
-      "banner": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
-      "link": "https://store.epicgames.com/p/monument-valley-3-e8f642"
+      "banner": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+      "link": "https://store.epicgames.com/p/alien-isolation"
     },
     {
       "platform": "Epic Games Store",
-      "title": "Mystery Game 13 - Holiday Sale 2026",
+      "title": "Mystery Game 14 - Holiday Sale 2026",
       "status": "Fresh Drop",
       "banner": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/p/[]"
     }
   ],
   "Prime Gaming": [
-    {
-      "platform": "Prime Gaming",
-      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
-      "link": "https://gaming.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN",
-      "status": "Fresh Drop",
-      "banner": ""
-    },
-    {
-      "platform": "Prime Gaming",
-      "title": "Bloodshed",
-      "link": "https://gaming.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
-      "status": "Fresh Drop",
-      "banner": ""
-    },
-    {
-      "platform": "Prime Gaming",
-      "title": "WarBreeds",
-      "link": "https://gaming.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4?g=s&ingress=amzn&ref_=SM_WarBreeds_S01_FGWP_CRWN",
-      "status": "Fresh Drop",
-      "banner": ""
-    },
     {
       "platform": "Prime Gaming",
       "title": "Unrailed!",
@@ -60,11 +39,24 @@
     },
     {
       "platform": "Prime Gaming",
-      "title": "Arcadia Fallen",
-      "link": "",
+      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+      "link": "https://gaming.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN",
       "status": "Fresh Drop",
-      "banner": "",
-      "cta": "Claim on Prime Gaming"
+      "banner": ""
+    },
+    {
+      "platform": "Prime Gaming",
+      "title": "Bloodshed",
+      "link": "https://gaming.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
+      "status": "Fresh Drop",
+      "banner": ""
+    },
+    {
+      "platform": "Prime Gaming",
+      "title": "WarBreeds",
+      "link": "https://gaming.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4?g=s&ingress=amzn&ref_=SM_WarBreeds_S01_FGWP_CRWN",
+      "status": "Fresh Drop",
+      "banner": ""
     },
     {
       "platform": "Prime Gaming",
