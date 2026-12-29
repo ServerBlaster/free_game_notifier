@@ -1,31 +1,17 @@
 [
   {
     "platform": "Epic Games Store",
-    "title": "Alien: Isolation",
+    "title": "The Survivalists",
     "status": "Fresh Drop",
-    "banner": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-    "link": "https://store.epicgames.com/p/alien-isolation"
+    "banner": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+    "link": "https://store.epicgames.com/p/the-survivalists-a43bfc"
   },
   {
     "platform": "Epic Games Store",
-    "title": "Mystery Game 14 - Holiday Sale 2026",
+    "title": "Mystery Game 15 - Holiday Sale 2026",
     "status": "Fresh Drop",
     "banner": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
     "link": "https://store.epicgames.com/p/[]"
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "Unrailed!",
-    "link": "https://gaming.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN",
-    "status": "Fresh Drop",
-    "banner": ""
-  },
-  {
-    "platform": "Prime Gaming",
-    "title": "The Coma 2B: Catacomb",
-    "link": "https://gaming.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN",
-    "status": "Fresh Drop",
-    "banner": ""
   },
   {
     "platform": "Prime Gaming",
@@ -52,6 +38,27 @@
     "platform": "Prime Gaming",
     "title": "WarBreeds",
     "link": "https://gaming.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4?g=s&ingress=amzn&ref_=SM_WarBreeds_S01_FGWP_CRWN",
+    "status": "Fresh Drop",
+    "banner": ""
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "Construction Simulator 3",
+    "link": "https://gaming.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9?g=s&ingress=amzn&ref_=SM_ConstructionSimulator3_S01_FGWP_CRWN",
+    "status": "Fresh Drop",
+    "banner": ""
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "Unrailed!",
+    "link": "https://gaming.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN",
+    "status": "Fresh Drop",
+    "banner": ""
+  },
+  {
+    "platform": "Prime Gaming",
+    "title": "The Coma 2B: Catacomb",
+    "link": "https://gaming.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN",
     "status": "Fresh Drop",
     "banner": ""
   },
